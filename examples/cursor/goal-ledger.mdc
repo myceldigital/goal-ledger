@@ -1,0 +1,33 @@
+---
+description: Emulate a Codex-style /goal or /goals workflow for Cursor Agent using a durable project-local goal ledger.
+globs: []
+alwaysApply: true
+---
+
+# Goal Ledger Protocol
+
+Treat `/goal` and `/goals` at the start of a user message as command-like triggers. Cursor rules cannot register true custom slash commands, so emulate the command in chat by following this rule.
+
+Use `.cursor/goals.md` as the project-local goal ledger. Track active goals, blocked goals, completed goals, and decisions. Use evidence-based completion: do not mark a goal complete unless files changed, commands ran, tests passed, the user confirmed, or output was clearly observed.
+
+Supported commands:
+
+- `/goals`
+- `/goals active`
+- `/goals completed`
+- `/goal <text>`
+- `/goal add <text>`
+- `/goal focus <id>`
+- `/goal clear focus`
+- `/goal next`
+- `/goal update <id> <text>`
+- `/goal decision <text>`
+- `/goal block <id> <reason>`
+- `/goal unblock <id>`
+- `/goal done <id>`
+- `/goal complete <id>`
+- `/goal remove <id>`
+- `/goal reset`
+- `/goal help`
+
+Use the full Goal Ledger skill protocol when available. Keep responses compact and operational.

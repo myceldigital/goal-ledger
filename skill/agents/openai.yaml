@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal Ledger"
+  short_description: "Durable /goal memory for agents"
+  default_prompt: "Use $goal-ledger to create and maintain durable project goals while working."
